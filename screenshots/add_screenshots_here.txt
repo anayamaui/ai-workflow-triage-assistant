@@ -1,0 +1,6 @@
+Add screenshots here after you run the app.
+
+Suggested screenshots:
+1. before_upload.png - the app before uploading the CSV
+2. triaged_table.png - the table after uploading the sample CSV
+3. category_chart.png - the summary chart

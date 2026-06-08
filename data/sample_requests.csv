@@ -1,0 +1,16 @@
+request_id,date_received,message,requester_type
+REQ-001,2026-01-05,I cannot log into the portal and I have an assignment deadline today.,Student
+REQ-002,2026-01-05,Can someone update the employer contact for ABC Company? The phone number changed.,Employer Partner
+REQ-003,2026-01-06,I submitted my form twice by mistake. Can you remove the duplicate?,Student
+REQ-004,2026-01-06,When is the deadline for financial aid documents?,Student
+REQ-005,2026-01-07,Need a weekly report of unresolved student issues by Friday morning.,Manager
+REQ-006,2026-01-07,The student record has the wrong email address. Please correct it.,Staff
+REQ-007,2026-01-08,I was charged twice and need help with billing.,Student
+REQ-008,2026-01-08,Can I get confirmation that my document was received?,Student
+REQ-009,2026-01-09,The link in the email is broken and I cannot complete the next step.,Student
+REQ-010,2026-01-09,Please add a new employer partner to the tracker.,Employer Partner
+REQ-011,2026-01-10,Urgent: student cannot access course materials before class starts.,Student
+REQ-012,2026-01-10,Can you resend the onboarding checklist?,New Hire
+REQ-013,2026-01-11,A student says their name is spelled wrong in the system.,Staff
+REQ-014,2026-01-11,Please send a status update on open requests for this week.,Manager
+REQ-015,2026-01-12,I need help understanding which form to complete for enrollment.,Student
