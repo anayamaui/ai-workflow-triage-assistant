@@ -4,6 +4,13 @@
 
 This project demonstrates how AI-assisted development can be used to automate a repetitive administrative workflow.
 
+## Portfolio Summary
+
+This project shows how I use AI-assisted development to solve practical workflow problems. Instead of building a random coding exercise, I focused on a realistic business process: reviewing incoming requests, identifying urgency, routing work to the right team, and creating a cleaner tracker for follow-up.
+
+The goal of this project is to demonstrate workflow thinking, process improvement, documentation, and the ability to use AI tools to build useful automations.
+
+
 The tool takes a CSV file of incoming requests and organizes each request by:
 
 - Category
