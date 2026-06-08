@@ -21,7 +21,26 @@ This project is designed for a job-search portfolio. It shows workflow analysis,
 Many teams receive repetitive requests through email, forms, spreadsheets, or support queues. Manually reviewing each request can take time and lead to inconsistent routing.
 
 I built this project to show how a simple automation can help turn messy incoming requests into a cleaner tracker that is easier to review and act on.
+## Demo Screenshots
 
+
+### Before: Incoming Requests
+
+The project starts with a simple CSV of fictional incoming requests.
+
+![Before: Incoming Requests](screenshots/before-sample-requests.png)
+
+### After: Automated Triage Output
+
+The automation adds category, urgency, suggested owner, due date, next step, draft response, and review status.
+
+![After: Automated Triage Output](screenshots/after-triaged-output.png)
+
+### Summary Chart
+
+The project also creates a quick category summary that could support reporting or team review.
+
+![Category Summary Chart](screenshots/category-summary-chart.png)
 ## Example Use Case
 
 A team receives messages like:
